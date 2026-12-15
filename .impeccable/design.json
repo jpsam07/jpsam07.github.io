@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T10:14:31+00:00",
+  "title": "Design System: Joaquin Paulo Samson",
+  "extensions": {
+    "colorMeta": {
+      "vinyl": {
+        "role": "primary",
+        "displayName": "Royal Vinyl",
+        "canonical": "oklch(39.4% 0.187 264.9)",
+        "tonalRamp": [
+          "oklch(15% 0.051 264.9)",
+          "oklch(26% 0.088 264.9)",
+          "oklch(37% 0.126 264.9)",
+          "oklch(48% 0.163 264.9)",
+          "oklch(59% 0.173 264.9)",
+          "oklch(70% 0.136 264.9)",
+          "oklch(82% 0.095 264.9)",
+          "oklch(95% 0.051 264.9)"
+        ]
+      },
+      "vinyl-deep": {
+        "role": "primary",
+        "displayName": "Deep Vinyl",
+        "canonical": "oklch(34.5% 0.163 265.1)",
+        "tonalRamp": [
+          "oklch(15% 0.044 265.1)",
+          "oklch(26% 0.077 265.1)",
+          "oklch(37% 0.110 265.1)",
+          "oklch(48% 0.142 265.1)",
+          "oklch(59% 0.151 265.1)",
+          "oklch(70% 0.119 265.1)",
+          "oklch(82% 0.083 265.1)",
+          "oklch(95% 0.044 265.1)"
+        ]
+      },
+      "ribbon": {
+        "role": "secondary",
+        "displayName": "Ribbon Red",
+        "canonical": "oklch(53.8% 0.2 23.6)",
+        "tonalRamp": [
+          "oklch(15% 0.055 23.6)",
+          "oklch(26% 0.095 23.6)",
+          "oklch(37% 0.135 23.6)",
+          "oklch(48% 0.175 23.6)",
+          "oklch(59% 0.185 23.6)",
+          "oklch(70% 0.145 23.6)",
+          "oklch(82% 0.102 23.6)",
+          "oklch(95% 0.055 23.6)"
+        ]
+      },
+      "marigold": {
+        "role": "tertiary",
+        "displayName": "Marigold",
+        "canonical": "oklch(81.8% 0.164 83.2)",
+        "tonalRamp": [
+          "oklch(15% 0.045 83.2)",
+          "oklch(26% 0.078 83.2)",
+          "oklch(37% 0.110 83.2)",
+          "oklch(48% 0.143 83.2)",
+          "oklch(59% 0.152 83.2)",
+          "oklch(70% 0.119 83.2)",
+          "oklch(82% 0.083 83.2)",
+          "oklch(95% 0.045 83.2)"
+        ]
+      },
+      "marigold-deep": {
+        "role": "tertiary",
+        "displayName": "Pressed Marigold",
+        "canonical": "oklch(75.2% 0.154 80.7)",
+        "tonalRamp": [
+          "oklch(15% 0.042 80.7)",
+          "oklch(26% 0.073 80.7)",
+          "oklch(37% 0.104 80.7)",
+          "oklch(48% 0.134 80.7)",
+          "oklch(59% 0.143 80.7)",
+          "oklch(70% 0.112 80.7)",
+          "oklch(82% 0.078 80.7)",
+          "oklch(95% 0.042 80.7)"
+        ]
+      },
+      "navy": {
+        "role": "neutral",
+        "displayName": "Tarp Navy",
+        "canonical": "oklch(20.0% 0.058 271.4)",
+        "tonalRamp": [
+          "oklch(15% 0.016 271.4)",
+          "oklch(26% 0.027 271.4)",
+          "oklch(37% 0.039 271.4)",
+          "oklch(48% 0.051 271.4)",
+          "oklch(59% 0.054 271.4)",
+          "oklch(70% 0.042 271.4)",
+          "oklch(82% 0.030 271.4)",
+          "oklch(95% 0.016 271.4)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "oklch(97.7% 0.005 275.0)",
+        "tonalRamp": [
+          "oklch(15% 0.001 275.0)",
+          "oklch(26% 0.002 275.0)",
+          "oklch(37% 0.003 275.0)",
+          "oklch(48% 0.004 275.0)",
+          "oklch(59% 0.005 275.0)",
+          "oklch(70% 0.004 275.0)",
+          "oklch(82% 0.003 275.0)",
+          "oklch(95% 0.001 275.0)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "oklch(100.0% 0.0 0)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(37% 0.000 0)",
+          "oklch(48% 0.000 0)",
+          "oklch(59% 0.000 0)",
+          "oklch(70% 0.000 0)",
+          "oklch(82% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Weave Tint",
+        "canonical": "oklch(94.7% 0.017 271.2)",
+        "tonalRamp": [
+          "oklch(15% 0.005 271.2)",
+          "oklch(26% 0.008 271.2)",
+          "oklch(37% 0.011 271.2)",
+          "oklch(48% 0.015 271.2)",
+          "oklch(59% 0.016 271.2)",
+          "oklch(70% 0.012 271.2)",
+          "oklch(82% 0.009 271.2)",
+          "oklch(95% 0.005 271.2)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline Blue",
+        "canonical": "oklch(86.6% 0.04 271.4)",
+        "tonalRamp": [
+          "oklch(15% 0.011 271.4)",
+          "oklch(26% 0.019 271.4)",
+          "oklch(37% 0.027 271.4)",
+          "oklch(48% 0.035 271.4)",
+          "oklch(59% 0.037 271.4)",
+          "oklch(70% 0.029 271.4)",
+          "oklch(82% 0.020 271.4)",
+          "oklch(95% 0.011 271.4)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "oklch(40.6% 0.072 273.6)",
+        "tonalRamp": [
+          "oklch(15% 0.020 273.6)",
+          "oklch(26% 0.034 273.6)",
+          "oklch(37% 0.048 273.6)",
+          "oklch(48% 0.063 273.6)",
+          "oklch(59% 0.067 273.6)",
+          "oklch(70% 0.052 273.6)",
+          "oklch(82% 0.037 273.6)",
+          "oklch(95% 0.020 273.6)"
+        ]
+      },
+      "on-vinyl-muted": {
+        "role": "neutral",
+        "displayName": "Vinyl Muted",
+        "canonical": "oklch(89.9% 0.037 272.1)",
+        "tonalRamp": [
+          "oklch(15% 0.010 272.1)",
+          "oklch(26% 0.017 272.1)",
+          "oklch(37% 0.025 272.1)",
+          "oklch(48% 0.032 272.1)",
+          "oklch(59% 0.034 272.1)",
+          "oklch(70% 0.027 272.1)",
+          "oklch(82% 0.019 272.1)",
+          "oklch(95% 0.010 272.1)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the hero tarp."
+      },
+      "display-closing": {
+        "displayName": "Display Closing",
+        "purpose": "The closing tarp question."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles in vinyl blue on paper."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Role panel, project and app names."
+      },
+      "ribbon": {
+        "displayName": "Ribbon",
+        "purpose": "Text on the notched red ribbon."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Red result figures inside starbursts."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "The marigold Email tag label."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The hero sentence on vinyl."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All reading text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Label band spans."
+      }
+    },
+    "shadows": [
+      {
+        "name": "stuck-on-ribbon",
+        "value": "drop-shadow(0 3px 4px rgba(5, 10, 40, 0.35))",
+        "purpose": "Filter on the ribbon, an object applied to the tarp."
+      },
+      {
+        "name": "stuck-on-burst",
+        "value": "drop-shadow(0 4px 6px rgba(5, 10, 40, 0.35))",
+        "purpose": "Filter on starburst shapes."
+      },
+      {
+        "name": "tag-lift",
+        "value": "0 4px 10px rgba(5, 10, 40, 0.35)",
+        "purpose": "Email tag at rest."
+      },
+      {
+        "name": "tag-lift-hover",
+        "value": "0 6px 14px rgba(5, 10, 40, 0.4)",
+        "purpose": "Email tag on hover."
+      },
+      {
+        "name": "current-lift",
+        "value": "0 10px 28px rgba(18, 53, 168, 0.25)",
+        "purpose": "Current role panel only."
+      },
+      {
+        "name": "printed-drop",
+        "value": "0 3px 0 #0e2b8c",
+        "purpose": "Text shadow on white display lettering on vinyl; the name adds 0 6px 14px rgba(5, 10, 40, 0.3)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Load moment, press scale and arrow nudge."
+      },
+      {
+        "name": "unfurl",
+        "value": "520ms ease-out, 40ms delay, clip-path from centre",
+        "purpose": "Hero ribbon on load. Gated by prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "slap",
+        "value": "420ms ease-out, delay 140ms + i * 60ms, from opacity 0, scale 1.25, blur 3px",
+        "purpose": "Starbursts on load; all settle by 680ms."
+      },
+      {
+        "name": "press",
+        "value": "140ms scale(0.97)",
+        "purpose": "Active state of the Email tag and Copy button."
+      },
+      {
+        "name": "state",
+        "value": "160ms ease",
+        "purpose": "Colour, background and border changes on hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "900px",
+        "purpose": "Hero, apps, rows and skills go to one column."
+      },
+      {
+        "name": "phone",
+        "value": "640px",
+        "purpose": "Axis moves left, smaller grommets and bursts, Apps nav link hides."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Email Tag",
+      "kind": "button",
+      "refersTo": "email-tag",
+      "description": "The one marigold pressable per view: a price tag hung from a grommet hole.",
+      "html": "<a class=\"ds-tag\" href=\"#\"><span class=\"ds-tag-hole\"></span><svg width=\"22\" height=\"22\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z\" stroke=\"currentColor\" stroke-width=\"8\"/></svg>Email me</a>",
+      "css": ".ds-tag{position:relative;display:inline-flex;align-items:center;gap:0.6rem;background:var(--marigold, #f6b81a);color:var(--navy, #0d1330);font-family:var(--display, 'Big Shoulders Display', 'Arial Narrow', sans-serif);font-weight:900;font-size:1.6rem;text-transform:uppercase;letter-spacing:0.03em;text-decoration:none;padding:0.7rem 1.5rem 0.7rem 2.6rem;border-radius:4px;box-shadow:0 4px 10px rgba(5,10,40,0.35);transition:transform 140ms cubic-bezier(0.23,1,0.32,1),background-color 160ms ease,box-shadow 160ms ease} .ds-tag-hole{position:absolute;left:0.9rem;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:radial-gradient(circle,var(--navy, #0d1330) 0 40%,var(--paper, #f6f7fb) 41% 100%)} .ds-tag:hover{background:var(--marigold-deep, #e0a20a);box-shadow:0 6px 14px rgba(5,10,40,0.4)} .ds-tag:active{transform:scale(0.97)} .ds-tag:focus-visible{outline:3px solid var(--marigold, #f6b81a);outline-offset:3px}"
+    },
+    {
+      "name": "Copy Button",
+      "kind": "button",
+      "refersTo": "copy-button",
+      "description": "Secondary action on vinyl: outlined white, never marigold.",
+      "html": "<div class=\"ds-vinyl-bg\"><button type=\"button\" class=\"ds-copy\">Copy address</button></div>",
+      "css": ".ds-vinyl-bg{background:var(--vinyl, #1235a8);padding:1.5rem} .ds-copy{font-family:var(--body, 'Archivo', 'Helvetica Neue', Arial, sans-serif);font-weight:600;font-size:1rem;color:#fff;background:transparent;border:2px solid rgba(255,255,255,0.6);border-radius:4px;padding:0.6rem 1rem;cursor:pointer;transition:border-color 160ms ease,transform 140ms cubic-bezier(0.23,1,0.32,1)} .ds-copy:hover{border-color:#fff} .ds-copy:active{transform:scale(0.97)} .ds-copy:focus-visible{outline:3px solid var(--marigold, #f6b81a);outline-offset:3px}"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "topbar",
+      "description": "Sticky navy strip with the display-caps mark and muted section links.",
+      "html": "<header class=\"ds-topbar\"><a class=\"ds-mark\" href=\"#\">J. P. Samson</a><nav class=\"ds-nav\"><a href=\"#\">Experience</a><a href=\"#\">Apps</a><a href=\"#\">Projects</a><a href=\"#\">Contact</a></nav></header>",
+      "css": ".ds-topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0.85rem 1.5rem;background:var(--navy, #0d1330);color:#fff} .ds-mark{font-family:var(--display, 'Big Shoulders Display', 'Arial Narrow', sans-serif);font-weight:900;font-size:1.5rem;letter-spacing:0.02em;text-transform:uppercase;text-decoration:none;color:#fff} .ds-nav{display:flex;gap:1.5rem} .ds-nav a{font-family:var(--body, 'Archivo', 'Helvetica Neue', Arial, sans-serif);font-weight:600;font-size:0.95rem;text-decoration:none;color:var(--on-vinyl-muted, #d5ddf7);transition:color 160ms ease;text-underline-offset:0.2em;text-decoration-thickness:2px} .ds-nav a:hover{color:#fff;text-decoration:underline} .ds-nav a:focus-visible,.ds-mark:focus-visible{outline:3px solid var(--marigold, #f6b81a);outline-offset:3px}"
+    },
+    {
+      "name": "Label Band",
+      "kind": "chip",
+      "refersTo": "label-band-lead",
+      "description": "The one tag system: square spans, first span solid, shared by projects and apps.",
+      "html": "<p class=\"ds-label\"><span>2024</span><span>Data</span><span>SQL Server, T-SQL</span><span>Source: Data With Baraa</span></p>",
+      "css": ".ds-label{display:flex;flex-wrap:wrap;gap:3px;margin:0} .ds-label span{font-family:var(--body, 'Archivo', 'Helvetica Neue', Arial, sans-serif);font-size:0.8rem;font-weight:600;padding:0.18rem 0.6rem;background:var(--tint, #e9edf9);color:var(--vinyl-deep, #0e2b8c)} .ds-label span:first-child{background:var(--vinyl, #1235a8);color:#fff}"
+    },
+    {
+      "name": "Ribbon",
+      "kind": "custom",
+      "refersTo": "ribbon",
+      "description": "Red banner with notched ends that announces the headline on the tarp.",
+      "html": "<div class=\"ds-vinyl-bg\"><span class=\"ds-ribbon\">Data Engineer who builds apps</span></div>",
+      "css": ".ds-vinyl-bg{background:var(--vinyl, #1235a8);padding:1.5rem} .ds-ribbon{display:inline-block;background:var(--ribbon, #c8202f);color:#fff;font-family:var(--display, 'Big Shoulders Display', 'Arial Narrow', sans-serif);font-weight:800;text-transform:uppercase;letter-spacing:0.05em;font-size:1.6rem;line-height:1;padding:0.6rem 2.4rem;clip-path:polygon(0 0,100% 0,calc(100% - 1.1rem) 50%,100% 100%,0 100%,1.1rem 50%);filter:drop-shadow(0 3px 4px rgba(5,10,40,0.35))}"
+    },
+    {
+      "name": "Starburst",
+      "kind": "custom",
+      "refersTo": "starburst",
+      "description": "White 20-point star carrying one measured result.",
+      "html": "<div class=\"ds-vinyl-bg\"><div class=\"ds-burst\"><svg class=\"ds-burst-shape\" viewBox=\"0 0 200 200\" aria-hidden=\"true\"><polygon points=\"100.0,2.0 112.8,19.0 130.3,6.8 137.2,26.9 157.6,20.7 158.0,42.0 179.3,42.4 173.1,62.8 193.2,69.7 181.0,87.2 198.0,100.0 181.0,112.8 193.2,130.3 173.1,137.2 179.3,157.6 158.0,158.0 157.6,179.3 137.2,173.1 130.3,193.2 112.8,181.0 100.0,198.0 87.2,181.0 69.7,193.2 62.8,173.1 42.4,179.3 42.0,158.0 20.7,157.6 26.9,137.2 6.8,130.3 19.0,112.8 2.0,100.0 19.0,87.2 6.8,69.7 26.9,62.8 20.7,42.4 42.0,42.0 42.4,20.7 62.8,26.9 69.7,6.8 87.2,19.0\"/></svg><span class=\"ds-burst-figure\">38%</span><span class=\"ds-burst-label\">faster disclosure workflow</span></div></div>",
+      "css": ".ds-vinyl-bg{background:var(--vinyl, #1235a8);padding:1.5rem} .ds-burst{position:relative;width:11rem;aspect-ratio:1;display:grid;place-content:center;text-align:center;color:var(--navy, #0d1330);padding:0 1.6rem;transform:rotate(-6deg)} .ds-burst-shape{position:absolute;inset:0;width:100%;height:100%;fill:#fff;filter:drop-shadow(0 4px 6px rgba(5,10,40,0.35))} .ds-burst-figure,.ds-burst-label{position:relative} .ds-burst-figure{font-family:var(--display, 'Big Shoulders Display', 'Arial Narrow', sans-serif);font-weight:900;font-size:2.6rem;line-height:0.95;color:var(--ribbon, #c8202f);text-transform:uppercase} .ds-burst-label{font-family:var(--body, 'Archivo', 'Helvetica Neue', Arial, sans-serif);font-size:0.82rem;line-height:1.25;font-weight:600;margin-top:0.3rem}"
+    },
+    {
+      "name": "Current Role Panel",
+      "kind": "card",
+      "refersTo": "role-panel-current",
+      "description": "The current role on the year axis: solid vinyl, white text, white diamond bullets.",
+      "html": "<div class=\"ds-panel\"><h3>Data Engineer<span>Nasdaq, Taguig</span></h3><ul><li>Automated a disclosure workflow in VBA, 38% faster.</li></ul></div>",
+      "css": ".ds-panel{background:var(--vinyl, #1235a8);border:2px solid var(--vinyl, #1235a8);color:#fff;border-radius:6px;padding:1.4rem 1.6rem 1.5rem;box-shadow:0 10px 28px rgba(18,53,168,0.25);font-family:var(--body, 'Archivo', 'Helvetica Neue', Arial, sans-serif)} .ds-panel h3{margin:0;font-family:var(--display, 'Big Shoulders Display', 'Arial Narrow', sans-serif);font-weight:800;font-size:2.1rem;line-height:1.05;text-transform:uppercase} .ds-panel h3 span{display:block;font-family:var(--body, 'Archivo', 'Helvetica Neue', Arial, sans-serif);font-weight:600;font-size:1rem;text-transform:none;margin-top:0.35rem;color:var(--on-vinyl-muted, #d5ddf7)} .ds-panel ul{list-style:none;margin:0.9rem 0 0;padding:0} .ds-panel li{position:relative;padding-left:1.2rem} .ds-panel li::before{content:'';position:absolute;left:0;top:0.62em;width:7px;height:7px;background:#fff;transform:rotate(45deg)}"
+    },
+    {
+      "name": "Project Row",
+      "kind": "card",
+      "refersTo": "label-band-span",
+      "description": "Ruled link row: display-caps name with arrow, body, and the label band.",
+      "html": "<a class=\"ds-row\" href=\"#\"><span class=\"ds-row-name\">SQL data warehouse<svg width=\"22\" height=\"22\" viewBox=\"0 0 256 256\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"24\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M64 192 192 64M88 64h104v104\"/></svg></span><span class=\"ds-row-body\">A medallion warehouse built from a tutorial.</span><span class=\"ds-row-label\"><span>2024</span><span>Data</span><span>Source: Data With Baraa</span></span></a>",
+      "css": ".ds-row{display:grid;grid-template-columns:minmax(10rem,16rem) minmax(0,1fr);grid-template-areas:'name body' 'name label';gap:0.6rem 2rem;padding:1.3rem 0.75rem;border-block:2px solid var(--line, #c9d2ee);text-decoration:none;color:var(--navy, #0d1330);font-family:var(--body, 'Archivo', 'Helvetica Neue', Arial, sans-serif);transition:background-color 160ms ease} .ds-row:hover{background:var(--tint, #e9edf9)} .ds-row:focus-visible{outline:3px solid var(--marigold, #f6b81a);outline-offset:3px} .ds-row-name{grid-area:name;display:flex;gap:0.3rem;font-family:var(--display, 'Big Shoulders Display', 'Arial Narrow', sans-serif);font-weight:800;font-size:1.7rem;line-height:1.05;text-transform:uppercase;color:var(--vinyl, #1235a8)} .ds-row-name svg{flex:none;margin-top:0.15rem;transition:transform 160ms cubic-bezier(0.23,1,0.32,1)} .ds-row:hover .ds-row-name svg{transform:translate(2px,-2px)} .ds-row-body{grid-area:body} .ds-row-label{grid-area:label;display:flex;flex-wrap:wrap;gap:3px} .ds-row-label span{font-size:0.8rem;font-weight:600;padding:0.18rem 0.6rem;background:var(--tint, #e9edf9);color:var(--vinyl-deep, #0e2b8c)} .ds-row-label span:first-child{background:var(--vinyl, #1235a8);color:#fff}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Achievement Tarpaulin",
+    "overview": "The site is a printed vinyl tarpaulin hung for a milestone, the kind a Filipino family puts up for a graduation or a new job. The opening and closing sections are royal-blue vinyl with a dashed hem stitched 14px inside the edge, a grommet at each corner and a faint printed weave. On the vinyl sit a red notched ribbon, the name in heavy white condensed caps and white starbursts that carry the measured results. Between the two tarps the page drops onto pale paper and navy ink for long reading. It stays a printed announcement and does not turn into a dashboard.\n\nThe density is low and loud at the edges and calm in the middle. Display type is very large and always uppercase. Body copy is a plain grotesque set at 60 to 72 characters. Colour is spent with intent: blue is the field, red marks a ribbon or the current thing, and marigold appears only where the reader can press. The world rejects the dark developer portfolio with a hero, two buttons and a card grid.\n\nMotion happens once, on load. The hero ribbon unfurls from its centre (520ms) and the three bursts are slapped on one after another (420ms each, 60ms apart). Everything settles before 700ms. With `prefers-reduced-motion: reduce` the ribbon and bursts render settled and smooth scrolling is off.",
+    "keyCharacteristics": [
+      "Royal-blue vinyl tarps open and close the page. Paper and navy ink carry the reading in between.",
+      "Huge white condensed caps (Big Shoulders Display 900) for names and titles.",
+      "A red ribbon with notched ends announces the headline.",
+      "White 20-point starbursts carry results, each slightly rotated.",
+      "One label band of square spans, with the first span solid, tags every project and app.",
+      "One vertical year axis orders experience by recency. The current role is the most saturated.",
+      "Marigold is reserved for pressables, focus and selection."
+    ],
+    "rules": [
+      {
+        "name": "The Marigold Means Press Rule",
+        "body": "Marigold appears only on things the reader can press or has focused: the Email tag, the skip link, the 3px focus ring and selection. One marigold pressable per view. Other buttons, such as Copy address, stay white on vinyl.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Is Now Rule",
+        "body": "Ribbon red marks the current role on the year axis (red year, red stop on a vinyl ring) and the announced figures. Older roles never take red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Caps Are Display Rule",
+        "body": "Uppercase belongs to Big Shoulders Display only. Archivo is never set in caps or tracked out, so no body-face eyebrows exist.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Drop Rule",
+        "body": "White display lettering on vinyl carries a printed drop of `0 3px 0` in Deep Vinyl, like a tarp print. The drop belongs to lettering only, never to boxes.",
+        "section": "typography"
+      },
+      {
+        "name": "The Recency Rule",
+        "body": "Lists run newest first. On the axis, saturation falls with age: the current role is solid vinyl, the next is a white panel, and older roles lose weight and fade to a tint border and muted text.",
+        "section": "layout"
+      },
+      {
+        "name": "The Only-On-Vinyl Rule",
+        "body": "Soft shadows belong to things stuck on the tarp and to the current role. Rows, cards and labels on paper stay flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep marigold (#f6b81a) on pressables, focus rings and selection only, with one marigold pressable per view.",
+      "Do mark the current role with ribbon red and solid vinyl, and fade older roles by weight and tint.",
+      "Do tag every project and app with the label band: square spans, first span solid, year or place first.",
+      "Do set every heading in Big Shoulders Display, uppercase, 800 or 900.",
+      "Do build grommets as flat two-tone rings and keep the dashed hem inside each tarp.",
+      "Do keep load motion under 700ms, run it once and gate it behind `prefers-reduced-motion: no-preference`.",
+      "Do use Phosphor bold icons as inline SVG, marked `aria-hidden`."
+    ],
+    "donts": [
+      "Don't use marigold for headings, decoration, borders or a second button in the same view.",
+      "Don't invent a second chip, pill or badge style next to the label band.",
+      "Don't put red on older roles or on plain body text.",
+      "Don't set Archivo in uppercase or tracked small caps above headings.",
+      "Don't add shadows to rows, labels or panels on paper; only stuck-on objects and the current role lift.",
+      "Don't replace the tarp with a dark hero, two buttons and a card grid.",
+      "Don't add looping, scroll-triggered or hover-scaling motion to the tarp."
+    ]
+  }
+}
