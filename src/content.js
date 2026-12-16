@@ -89,6 +89,7 @@ export const aiPractice = [
 
 // year: when the repository was created. source: the tutorial credited in its README.
 export const projects = [
+  { name: 'Merchant Center research', year: 2026, kind: 'Data', stack: 'Python, DuckDB, Streamlit', source: 'Independent study with AI assistance', body: 'Among 9,100 Shopify app ratings, 13.3% gave one or two stars. Counting only written reviews raised that figure to 15.6%. A separate survey simulation shows how the mix of respondents can change a result.', href: 'https://github.com/jpsam07/merchant-center-research' },
   { name: 'SQL data warehouse', year: 2025, kind: 'Data', stack: 'SQL', source: 'Data With Baraa', body: 'A layered warehouse built from scratch, starting with the bronze layer.', href: 'https://github.com/jpsam07/sql-data-warehouse-project-from-scratch' },
   { name: 'Support Ticket Workflow', year: 2025, kind: 'Web app', stack: 'Python, Streamlit', source: 'Streamlit', body: 'A support ticket app with a form and a ticket dashboard.', href: 'https://github.com/jpsam07/support-ticket-workflow' },
   { name: 'Friends Page', year: 2025, kind: 'Web app', stack: 'Flask, JavaScript', source: 'Tech With Tim', body: 'A small full-stack app to add, edit and delete friend records.', href: 'https://github.com/jpsam07/js-and-python-simple-full-stack-web-app' },
