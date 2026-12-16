@@ -516,7 +516,7 @@ ul, ol { list-style: none; }
 /* Projects: rows that wear one label band */
 .projects { border-top: 2px solid var(--line); }
 .projects li { border-bottom: 2px solid var(--line); }
-.projects a {
+.projects li > a {
   display: grid;
   grid-template-columns: minmax(14rem, 22rem) minmax(0, 1fr);
   grid-template-areas: "name body" "name label";
@@ -525,7 +525,26 @@ ul, ol { list-style: none; }
   text-decoration: none;
   transition: background-color 160ms ease;
 }
-.projects a:hover { background: var(--tint); }
+.projects li > a:hover { background: var(--tint); }
+.project-demos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  padding: 0 0.75rem 1.3rem;
+}
+.project-demos a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 0.85rem;
+  min-height: 44px;
+  font-size: 1rem;
+  font-weight: 700;
+  background: var(--vinyl);
+  color: var(--white);
+  text-decoration: none;
+}
+.project-demos a:hover { background: var(--vinyl-deep); text-decoration: underline; }
 .p-name {
   grid-area: name;
   display: flex;
@@ -622,7 +641,7 @@ ul, ol { list-style: none; }
   .bursts { margin-top: 1.5rem; justify-self: start; }
   .apps-band > .apps { grid-template-columns: minmax(0, 1fr); }
   .ai > div,
-  .projects a { grid-template-columns: minmax(0, 1fr); grid-template-areas: "name" "body" "label"; }
+  .projects li > a { grid-template-columns: minmax(0, 1fr); grid-template-areas: "name" "body" "label"; }
   .skills { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {

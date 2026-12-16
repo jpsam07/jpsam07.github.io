@@ -205,6 +205,15 @@ export default function App() {
                     <span>Source: {p.source}</span>
                   </span>
                 </a>
+                {p.demos && (
+                  <div className="project-demos">
+                    {p.demos.map(({ label, href }) => (
+                      <a key={href} href={href} target="_blank" rel="noreferrer">
+                        {label} <ArrowUpRight size={17} weight="bold" aria-hidden="true" />
+                      </a>
+                    ))}
+                  </div>
+                )}
               </li>
             ))}
           </ul>
